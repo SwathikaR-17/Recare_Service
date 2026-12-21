@@ -99,10 +99,6 @@ export default function About() {
               <div className="about-badge-icon">
                 <ShieldCheck size={25} />
               </div>
-              <div>
-                <strong>Professional Service</strong>
-                <span>Appliance Repair & Solutions</span>
-              </div>
             </div>
           </motion.div>
 

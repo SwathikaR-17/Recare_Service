@@ -14,7 +14,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 
-const phoneNumber = "919849788805";
+const phoneNumber = "918099048296";
 
 const services = [
   { name: "AC Repair & Service", icon: Wind },
@@ -61,15 +61,15 @@ export default function Hero() {
               Explore Services <ArrowRight size={19} />
             </a>
 
-            <a
-              href={`https://wa.me/${phoneNumber}?text=${whatsappMessage}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="secondary-button"
+            <button
+            onClick={() => {
+                document.getElementById("booking")?.scrollIntoView({
+                behavior: "smooth",
+                });
+            }}
             >
-              <MessageCircle size={18} />
-              WhatsApp Us
-            </a>
+            Book a Service
+            </button>
           </div>
 
           <div className="hero-assurance">
@@ -125,17 +125,6 @@ export default function Hero() {
               <span>Electronics Repair & Solutions</span>
             </div>
 
-          </div>
-
-          <div className="floating-card">
-            <div className="floating-icon">
-              <Phone size={22} />
-            </div>
-
-            <div>
-              <strong>Need a Repair?</strong>
-              <span>We're just a call away.</span>
-            </div>
           </div>
 
         </motion.div>
